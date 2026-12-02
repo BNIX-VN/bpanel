@@ -842,7 +842,7 @@ function App() {
   const [bootstrapping, setBootstrapping] = useState(true);
   const [standaloneEditor] = useState(() => editorParamsFromLocation());
   const [fileManagerTarget] = useState(() => fileManagerTargetFromLocation());
-  const [username, setUsername] = useState('admin');
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [otpCode, setOtpCode] = useState('');
   // The passkey challenge the server handed back with the password check, and
